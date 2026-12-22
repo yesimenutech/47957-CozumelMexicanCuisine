@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozumel Mexican Cuisine | Authentic Coastal Mexican Food &amp; Seafood in Kennewick, WA</title>
+    <meta name="description" content="Experience authentic coastal Mexican cuisine and fresh flavors at Cozumel Mexican Cuisine in Kennewick, WA. Dine in or order online today.">
+    <link rel="canonical" href="https://cozumelmexicancuisine.onlineordering.io/">
+    <meta property="og:title" content="Cozumel Mexican Cuisine | Kennewick, WA">
+    <meta property="og:description" content="Vibrant and authentic Mexican cuisine crafted with fresh ingredients in Kennewick, WA. Order online now.">
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_1200/v1797975755/fachada_cozumel_vprrva.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cozumel Mexican Cuisine | Kennewick, WA">
+    <meta name="twitter:description" content="Authentic coastal Mexican cuisine and fresh flavors in Kennewick, WA.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_1200/v1797975755/fachada_cozumel_vprrva.webp">
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_250,c_limit/v1797975750/CozumelMexCuisineLOGO__1_wwn28n.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Cozumel Mexican Cuisine",
+        "image": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_1200/v1797975755/fachada_cozumel_vprrva.webp",
+        "logo": "https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_250,c_limit/v1797975750/CozumelMexCuisineLOGO__1_wwn28n.webp",
+        "servesCuisine": ["Mexican", "Seafood", "Coastal Mexican"],
+        "telephone": "+1-509-579-0404",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "3801 S Zintel Way Suite 110",
+            "addressLocality": "Kennewick",
+            "addressRegion": "WA",
+            "postalCode": "99337",
+            "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "11:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Friday", "Saturday"],
+                "opens": "11:00",
+                "closes": "21:00"
+            }
+        ],
+        "hasMenu": "https://cozumelmexicancuisine.onlineordering.io/en/menu",
+        "acceptsReservations": "False",
+        "sameAs": [
+            "https://www.instagram.com/cozumel.mexicancuisine/",
+            "https://www.tiktok.com/@cozumel.mexicancuisine?lang=en"
+        ]
+    }
+    </script>
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --coral: #E84A1A;
+            --coral-deep: #D93814;
+            --ocean: #1A6B9C;
+            --turquoise: #3DA5D9;
+            --sun: #F7C948;
+            --gold: #E5A93B;
+            --palm: #4C9A42;
+            --ink: #000000;
+            --paper: #FFFFFF;
+            --sand: #FFF9ED;
+            --sand-border: #E8DFC8;
+            --text-body: #1E1E1E;
+            --text-muted: #4A4A4A;
+            --font-script: 'Yellowtail', cursive;
+            --font-display: 'Oswald', sans-serif;
+            --font-sans: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.65;
+            color: var(--text-body);
+            background-color: var(--paper);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            background-color: var(--paper);
+            border-bottom: 3px solid var(--ink);
+            transition: padding 0.3s ease, background-color 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: var(--font-display);
+            font-size: 22px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--ink);
+        }
+
+        .navbar-brand-mark {
+            width: 36px;
+            height: 36px;
+            object-fit: contain;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            gap: 32px;
+        }
+
+        .nav-link {
+            font-family: var(--font-display);
+            font-size: 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--ink);
+            position: relative;
+            padding: 4px 0;
+            transition: color 0.25s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--coral);
+            transition: width 0.25s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--coral-deep);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            border: 2px solid var(--ink);
+            background: var(--paper);
+            overflow: hidden;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            padding: 5px 12px;
+            font-family: var(--font-display);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            color: var(--ink);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--sun);
+            color: var(--ink);
+        }
+
+        .navbar-toggler {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: 2px solid var(--ink);
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .toggler-icon {
+            width: 24px;
+            height: 2px;
+            background-color: var(--ink);
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section - Full Bleed */
+        .hero {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-top: 90px;
+            padding-bottom: 84px;
+            overflow: hidden;
+            background-color: var(--ocean);
+        }
+
+        .hero-bg-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            z-index: 0;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(
+                180deg,
+                rgba(0, 0, 0, 0.15) 0%,
+                rgba(0, 0, 0, 0.35) 55%,
+                rgba(0, 0, 0, 0.78) 100%
+            );
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: var(--paper);
+            max-width: 860px;
+            padding: 0 24px;
+            animation: heroReveal 0.8s ease-out both;
+        }
+
+        @keyframes heroReveal {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-logo-container {
+            margin-bottom: 18px;
+        }
+
+        .hero-logo {
+            max-height: 170px;
+            width: auto;
+            margin: 0 auto;
+            filter: drop-shadow(0 4px 14px rgba(255, 255, 255, 0.38)) drop-shadow(0 8px 20px rgba(0, 0, 0, 0.45));
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: var(--sun);
+            color: var(--ink);
+            font-family: var(--font-display);
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            padding: 6px 20px;
+            border: 2px solid var(--ink);
+            margin-bottom: 14px;
+        }
+
+        .hero-title {
+            font-family: var(--font-script);
+            font-size: clamp(46px, 7vw, 82px);
+            font-weight: 400;
+            line-height: 1.05;
+            color: var(--paper);
+            margin-bottom: 18px;
+            text-shadow: 3px 3px 0 var(--ink), 0 6px 18px rgba(0, 0, 0, 0.55);
+        }
+
+        .hero-address {
+            font-family: var(--font-display);
+            font-size: 16px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--paper);
+            margin-bottom: 28px;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-order {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--coral);
+            color: var(--paper);
+            font-family: var(--font-display);
+            font-size: 17px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 15px 38px;
+            border: 3px solid var(--ink);
+            box-shadow: 5px 5px 0 var(--ink);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+            cursor: pointer;
+        }
+
+        .btn-order:hover {
+            background-color: var(--coral-deep);
+            transform: translate(-2px, -2px);
+            box-shadow: 7px 7px 0 var(--ink);
+        }
+
+        .btn-secondary-hero {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--paper);
+            color: var(--ink);
+            font-family: var(--font-display);
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 15px 34px;
+            border: 3px solid var(--ink);
+            box-shadow: 5px 5px 0 var(--ocean);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+
+        .btn-secondary-hero:hover {
+            background-color: var(--sun);
+            transform: translate(-2px, -2px);
+            box-shadow: 7px 7px 0 var(--ocean);
+        }
+
+        .hero-wave-divider {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -1px;
+            z-index: 3;
+            line-height: 0;
+        }
+
+        .hero-wave-divider svg {
+            width: 100%;
+            height: 46px;
+            display: block;
+        }
+
+        /* Editorial Section Headers */
+        .section-label {
+            display: inline-block;
+            font-family: var(--font-display);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            background-color: var(--sun);
+            color: var(--ink);
+            padding: 5px 14px;
+            border: 2px solid var(--ink);
+            margin-bottom: 14px;
+        }
+
+        .section-title {
+            font-family: var(--font-script);
+            font-size: clamp(38px, 5vw, 58px);
+            font-weight: 400;
+            line-height: 1.1;
+            color: var(--coral-deep);
+            margin-bottom: 20px;
+        }
+
+        .section-title.light {
+            color: var(--paper);
+        }
+
+        .centered {
+            text-align: center;
+        }
+
+        /* About Section - Asymmetric Editorial */
+        .about-section {
+            padding: 96px 0;
+            background-color: var(--sand);
+            border-bottom: 3px solid var(--ink);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--text-body);
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .about-accent-rule {
+            width: 72px;
+            height: 4px;
+            background-color: var(--palm);
+            margin: 24px 0;
+        }
+
+        .about-images-editorial {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .editorial-frame {
+            border: 4px solid var(--ink);
+            background: var(--paper);
+            padding: 6px;
+            box-shadow: 7px 7px 0 var(--ocean);
+        }
+
+        .editorial-frame.offset {
+            margin-top: 40px;
+            box-shadow: 7px 7px 0 var(--gold);
+        }
+
+        .about-image {
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 96px 0;
+            background-color: var(--paper);
+            border-bottom: 3px solid var(--ink);
+        }
+
+        .gallery-intro {
+            max-width: 620px;
+            margin: 0 auto 44px;
+            color: var(--text-muted);
+            font-size: 17px;
+            text-align: center;
+        }
+
+        #gallery-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border: 3px solid var(--ink);
+            background: var(--sand);
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 6px 6px 0 var(--turquoise);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.45s ease;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.06);
+        }
+
+        .gallery-cta-wrap {
+            margin-top: 52px;
+            text-align: center;
+        }
+
+        /* Info Section */
+        .info-section {
+            padding: 96px 0;
+            background-color: var(--ocean);
+            color: var(--paper);
+            border-bottom: 3px solid var(--ink);
+            position: relative;
+        }
+
+        .info-layout {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border: 3px solid var(--ink);
+            background-color: var(--paper);
+            color: var(--ink);
+            box-shadow: 10px 10px 0 var(--sun);
+            margin-top: 40px;
+        }
+
+        .info-cell {
+            padding: 40px 32px;
+            border-right: 2px solid var(--ink);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .info-cell:last-child {
+            border-right: none;
+        }
+
+        .info-cell-tag {
+            font-family: var(--font-display);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--palm);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-cell h4 {
+            font-family: var(--font-display);
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--ink);
+            margin-bottom: 14px;
+        }
+
+        .info-cell p {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--text-body);
+        }
+
+        .info-phone-link {
+            font-family: var(--font-display);
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--coral-deep);
+            letter-spacing: 1px;
+        }
+
+        .info-phone-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--ink);
+            color: var(--paper);
+            padding: 64px 0 36px;
+        }
+
+        .footer-top {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr;
+            gap: 48px;
+            padding-bottom: 44px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .footer-brand-name {
+            font-family: var(--font-script);
+            font-size: 38px;
+            color: var(--sun);
+            line-height: 1.1;
+            margin-bottom: 14px;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-display);
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--turquoise);
+            margin-bottom: 16px;
+        }
+
+        .footer-col p {
+            font-size: 15px;
+            line-height: 1.75;
+            color: #D8D8D8;
+        }
+
+        .social-row {
+            margin-top: 20px;
+            display: flex;
+            gap: 14px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border: 2px solid var(--paper);
+            color: var(--paper);
+            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .social-link:hover {
+            background-color: var(--sun);
+            border-color: var(--sun);
+            color: var(--ink);
+        }
+
+        .footer-bottom {
+            padding-top: 28px;
+            text-align: center;
+            font-size: 14px;
+            color: #BDBDBD;
+        }
+
+        .footer-bottom a {
+            color: var(--sun);
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--coral);
+        }
+
+        /* Hidden legacy containers kept for state compatibility */
+        .hidden-legacy {
+            display: none !important;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .about-images-editorial {
+                max-width: 600px;
+                margin: 0 auto;
+            }
+
+            #gallery-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .info-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .info-cell {
+                border-right: none;
+                border-bottom: 2px solid var(--ink);
+            }
+
+            .info-cell:last-child {
+                border-bottom: none;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-toggler {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background-color: var(--paper);
+                border-bottom: 3px solid var(--ink);
+                padding: 24px;
+                gap: 20px;
+                transform: translateY(-120%);
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.3s ease;
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .hero {
+                min-height: 92vh;
+                padding-bottom: 72px;
+            }
+
+            .hero-logo {
+                max-height: 135px;
+            }
+
+            #gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .footer-top {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .editorial-frame.offset {
+                margin-top: 0;
+            }
+
+            .about-images-editorial {
+                grid-template-columns: 1fr;
+            }
+
+            .btn-order,
+            .btn-secondary-hero {
+                width: 100%;
+            }
+        }
+
+        /* Scroll reveal */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+
+        .reveal-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--sand);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--coral);
+            border: 2px solid var(--ink);
+        }
+    </style>
+    <script>
+        window.MENU_TECH_STATE = {
+            "cuid": "#",
+            "info": {
+                "hours": "Sunday - Thursday: 11:00 AM - 8:00 PM\nFriday & Saturday: 11:00 AM - 9:00 PM",
+                "phone": "509-579-0404",
+                "address": "3801 S Zintel Way Suite 110, Kennewick, WA 99337"
+            },
+            "lang": "en",
+            "ruid": "#",
+            "title": "Cozumel Mexican Cuisine",
+            "titles": {
+                "info-title": "Information",
+                "about-title": "We are Cozumel Mexican Cuisine",
+                "gallery-title": "Delicious Mexican Food",
+                "info-subtitle": "Visit Us",
+                "about-subtitle": "About Us",
+                "gallery-subtitle": "Love At First Bite"
+            },
+            "contact": {
+                "hours": "Sunday - Thursday: 11:00 AM - 8:00 PM\nFriday & Saturday: 11:00 AM - 9:00 PM",
+                "phone": "509-579-0404",
+                "address": "3801 S Zintel Way Suite 110, Kennewick, WA 99337"
+            },
+            "gallery": [
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975795/image_-_2026-07-08T105903.598_x7wxbv.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975796/image_-_2026-07-08T105902.224_ptx5co.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975796/image_-_2026-07-08T105900.476_urjmdb.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975797/image_-_2026-07-08T105857.971_ruzwdx.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975798/image_-_2026-07-08T105858.779_joi2pm.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975798/image_-_2026-07-08T105856.211_esaycl.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975799/image_-_2026-07-08T105854.965_naq0pq.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975800/image_-_2026-07-06T092047.467_pcrus3.png",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975801/image_-_2026-07-08T105852.786_qtasjn.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975802/image_-_2026-07-06T092043.586_ljkez7.png",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975802/image_-_2026-07-06T092045.885_hiecdr.png",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975803/image_-_2026-07-06T092042.647_nlhejw.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975804/image_-_2026-07-06T092040.934_bvglc8.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975805/image_-_2026-07-06T092039.318_qkmrhd.png",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975806/image_-_2026-07-06T092036.668_ebotnd.png",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975806/image_-_2026-07-06T092034.473_ywfupd.webp",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975807/image_-_2026-07-06T092033.622_oqaqgf.webp"
+            ],
+            "heroImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975755/fachada_cozumel_vprrva.webp",
+            "logoImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975750/CozumelMexCuisineLOGO__1_wwn28n.webp",
+            "socials": [
+                { "url": "https://www.instagram.com/cozumel.mexicancuisine/", "platform": "instagram" },
+                { "url": "https://www.tiktok.com/@cozumel.mexicancuisine?lang=en", "platform": "tiktok" }
+            ],
+            "showInfo": true,
+            "aboutImg1": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975777/cozumel_fachada1_tnte83.webp",
+            "aboutImg2": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1797975780/cozumel_facjhada_3_kmstdl.webp",
+            "showAbout": true,
+            "showPromo": false,
+            "showGallery": true,
+            "showCatering": false,
+            "showDelivery": false,
+            "showReservations": false,
+            "heroAddress": "3801 S Zintel Way Suite 110, Kennewick, WA 99337",
+            "paragraphs": {
+                "about": "At Cozumel Mexican Cuisine, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.\n\nThe secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.\n\nOur mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust."
+            }
+        };
+    </script>
+</head>
+<body>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <div class="container nav-container">
+            <a href="#hero-section" class="navbar-brand" id="nav-brand">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_250,c_limit/v1797975750/CozumelMexCuisineLOGO__1_wwn28n.webp" alt="Cozumel Mexican Cuisine" class="navbar-brand-mark" width="36" height="36">
+                <span id="nav-brand-text">Cozumel Mexican Cuisine</span>
+            </a>
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero-section" class="nav-link" data-en="Home" data-es="Inicio">Home</a></li>
+                <li><a href="#about-section" class="nav-link" data-en="About" data-es="Nosotros">About</a></li>
+                <li><a href="#gallery-section" class="nav-link" data-en="Gallery" data-es="Galería">Gallery</a></li>
+                <li><a href="#info-section" class="nav-link" data-en="Location" data-es="Ubicación">Location</a></li>
+                <li>
+                    <div class="lang-switch" role="group" aria-label="Language switcher">
+                        <button type="button" id="lang-en" class="lang-btn active">EN</button>
+                        <button type="button" id="lang-es" class="lang-btn">ES</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero-section">
+        <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_1600/v1797975755/fachada_cozumel_vprrva.webp" alt="Cozumel Mexican Cuisine storefront in Kennewick, Washington" class="hero-bg-img" id="hero-bg-img" fetchpriority="high">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_400,c_limit/v1797975750/CozumelMexCuisineLOGO__1_wwn28n.webp" id="hero-logo" alt="Cozumel Mexican Cuisine Logo" class="hero-logo" width="220" height="170">
+            </div>
+            <span class="hero-badge" data-en="Coastal Mexican Kitchen" data-es="Cocina Mexicana Costeña">Coastal Mexican Kitchen</span>
+            <h1 class="hero-title" data-en="Bold Flavors, Island Spirit" data-es="Sabor Auténtico, Espíritu Costeño">Bold Flavors, Island Spirit</h1>
+            <p class="hero-address" id="hero-address">3801 S Zintel Way Suite 110, Kennewick, WA 99337</p>
+            <div class="hero-actions">
+                <a href="https://cozumelmexicancuisine.onlineordering.io/en/menu" target="_blank" rel="noopener noreferrer" class="btn-order" data-en="Order Online" data-es="Ordenar en Línea">Order Online</a>
+                <a href="#gallery-section" class="btn-secondary-hero" data-en="Explore Dishes" data-es="Ver Platillos">Explore Dishes</a>
+            </div>
+        </div>
+        <div class="hero-wave-divider" aria-hidden="true">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,24 C240,60 480,0 720,28 C960,56 1200,4 1440,30 L1440,60 L0,60 Z" fill="#FFF9ED" stroke="#000000" stroke-width="3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-section reveal-section" id="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="section-label" id="about-subtitle" data-en="About Us" data-es="Nosotros">About Us</span>
+                        <h2 class="section-title" id="about-title" data-en="We are Cozumel Mexican Cuisine" data-es="Somos Cozumel Mexican Cuisine">We are Cozumel Mexican Cuisine</h2>
+                        <div class="about-accent-rule" aria-hidden="true"></div>
+                        <p id="about-p1" data-en="At Cozumel Mexican Cuisine, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied." data-es="En Cozumel Mexican Cuisine nos enorgullece ofrecer a nuestros clientes auténtica y vibrante comida mexicana, preparada con dedicación y rica tradición culinaria. Cada platillo está lleno de sabor y pensado para brindarte una experiencia memorable.">At Cozumel Mexican Cuisine, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.</p>
+                        <p id="about-p2" data-en="The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite." data-es="El secreto de nuestro éxito es sencillo: crear platillos excepcionales con ingredientes frescos y de alta calidad que capturan la verdadera esencia de la cocina mexicana en cada bocado.">The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.</p>
+                        <p id="about-p3" data-en="Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust." data-es="Nuestra misión es ayudarte a disfrutar los momentos que realmente importan. Disfruta gran comida, una bebida refrescante y, sobre todo, relájate y siéntete como en casa. Agradecemos sinceramente tu apoyo y confianza.">Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust.</p>
+                    </div>
+                    <div class="about-images-editorial">
+                        <div class="editorial-frame">
+                            <img id="about-img-1" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_700/v1797975777/cozumel_fachada1_tnte83.webp" alt="Cozumel Mexican Cuisine exterior" class="about-image" loading="lazy" width="400" height="500">
+                        </div>
+                        <div class="editorial-frame offset">
+                            <img id="about-img-2" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto:eco,w_700/v1797975780/cozumel_facjhada_3_kmstdl.webp" alt="Cozumel Mexican Cuisine dining entrance" class="about-image" loading="lazy" width="400" height="500">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section reveal-section" id="gallery-section">
+            <div class="container">
+                <div class="centered">
+                    <span class="section-label" id="gallery-subtitle" data-en="Love At First Bite" data-es="Amor al Primer Bocado">Love At First Bite</span>
+                    <h2 class="section-title centered" id="gallery-title" data-en="Delicious Mexican Food" data-es="Deliciosa Comida Mexicana">Delicious Mexican Food</h2>
+                    <p class="gallery-intro" data-en="Freshly prepared plates, coastal favorites, and traditional recipes crafted daily." data-es="Platillos recién preparados, especialidades costeñas y recetas tradicionales elaboradas cada día.">Freshly prepared plates, coastal favorites, and traditional recipes crafted daily.</p>
+                </div>
+                <div id="gallery-container"></div>
+                <div class="gallery-cta-wrap">
+                    <a href="https://cozumelmexicancuisine.onlineordering.io/en/menu" target="_blank" rel="noopener noreferrer" class="btn-order" data-en="View Full Menu &amp; Order" data-es="Ver Menú Completo y Ordenar">View Full Menu &amp; Order</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section reveal-section" id="info-section">
+            <div class="container">
+                <div class="centered">
+                    <span class="section-label" id="info-subtitle" data-en="Visit Us" data-es="Visítanos">Visit Us</span>
+                    <h2 class="section-title light centered" id="info-title" data-en="Information" data-es="Información">Information</h2>
+                </div>
+                <div class="info-layout">
+                    <div class="info-cell">
+                        <span class="info-cell-tag">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            <span data-en="Schedule" data-es="Horario">Schedule</span>
+                        </span>
+                        <h4 data-en="Opening Hours" data-es="Horarios">Opening Hours</h4>
+                        <p id="info-hours">Sunday - Thursday: 11:00 AM - 8:00 PM<br>Friday &amp; Saturday: 11:00 AM - 9:00 PM</p>
+                    </div>
+                    <div class="info-cell">
+                        <span class="info-cell-tag">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span data-en="Call Us" data-es="Llámanos">Call Us</span>
+                        </span>
+                        <h4 data-en="Phone" data-es="Teléfono">Phone</h4>
+                        <p><a href="tel:5095790404" id="info-phone" class="info-phone-link">509-579-0404</a></p>
+                    </div>
+                    <div class="info-cell">
+                        <span class="info-cell-tag">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span data-en="Find Us" data-es="Encuéntranos">Find Us</span>
+                        </span>
+                        <h4 data-en="Address" data-es="Dirección">Address</h4>
+                        <p id="info-address">3801 S Zintel Way Suite 110, Kennewick, WA 99337</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div class="footer-brand-name">Cozumel Mexican Cuisine</div>
+                    <p data-en="Authentic Mexican flavors crafted with fresh ingredients in Kennewick, Washington." data-es="Auténticos sabores mexicanos preparados con ingredientes frescos en Kennewick, Washington.">Authentic Mexican flavors crafted with fresh ingredients in Kennewick, Washington.</p>
+                    <div id="social-icons" class="social-row"></div>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Contact Us" data-es="Contáctanos">Contact Us</h4>
+                    <p id="footer-address">3801 S Zintel Way Suite 110, Kennewick, WA 99337</p>
+                    <p id="footer-phone">Phone: 509-579-0404</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-en="Opening Hours" data-es="Horarios">Opening Hours</h4>
+                    <p id="footer-hours">Sunday - Thursday: 11:00 AM - 8:00 PM<br>Friday &amp; Saturday: 11:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2015-<span id="copyright-year"></span> Powered by <a href="https://menutech.xyz" target="_blank" rel="noopener noreferrer">Menutech</a>. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div class="hidden-legacy" aria-hidden="true">
+        <script src="https://www.fbgcdn.com/embedder/js/ewm2.js"></script>
+        <script src="https://menutech.xyz/menutechUI.min.js"></script>
+        <menutech-orders id="hero-orders" cuid="#" ruid="#" background="#E84A1A" color="#ffffff" data-glf-cuid="#" data-glf-ruid="#"></menutech-orders>
+        <div id="hero-reservations-wrapper">
+            <menutech-reservations id="hero-reservations" cuid="#" ruid="#" background="#1A6B9C" color="#ffffff" data-glf-cuid="#" data-glf-ruid="#" data-glf-reservation="true"></menutech-reservations>
+        </div>
+    </div>
+
+    <script>
+        (function (global) {
+            'use strict';
+            var CLOUDINARY_HOST = 'res.cloudinary.com';
+            var TRANSFORMATION_PARAMS = [
+                'a_', 'ac_', 'af_', 'ar_', 'b_', 'bo_', 'br_', 'c_', 'co_', 'cs_', 'd_',
+                'dl_', 'dn_', 'dpr_', 'du_', 'e_', 'eo_', 'f_', 'fl_', 'fn_', 'fps_',
+                'g_', 'h_', 'if_', 'ki_', 'l_', 'o_', 'p_', 'pg_', 'q_', 'r_', 'so_',
+                'sp_', 'sr_', 't_', 'u_', 'vc_', 'vs_', 'w_', 'x_', 'y_', 'z_'
+            ];
+
+            function isCloudinaryUrl(url) {
+                return typeof url === 'string' && url.indexOf(CLOUDINARY_HOST) !== -1;
+            }
+
+            function splitSuffix(url) {
+                var hash = '', query = '', base = url;
+                var hashAt = base.indexOf('#');
+                if (hashAt !== -1) { hash = base.slice(hashAt); base = base.slice(0, hashAt); }
+                var queryAt = base.indexOf('?');
+                if (queryAt !== -1) { query = base.slice(queryAt); base = base.slice(0, queryAt); }
+                return { base: base, query: query, hash: hash };
+            }
+
+            function looksLikeTransformation(segment) {
+                if (!segment || segment.indexOf('_') === -1) return false;
+                if (/^v\d+$/.test(segment)) return false;
+                return segment.split(',').every(function (part) {
+                    return TRANSFORMATION_PARAMS.some(function (prefix) {
+                        return part.indexOf(prefix) === 0;
+                    });
+                });
+            }
+
+            function optimizeUrl(url, options) {
+                options = options || {};
+                if (!isCloudinaryUrl(url)) return url;
+                var parts = splitSuffix(url);
+                var match = parts.base.match(/^(https?:\/\/res\.cloudinary\.com\/[^/]+\/)(image|video)\/upload\/(.+)$/);
+                if (!match) return url;
+                var segments = match[3].split('/');
+                if (looksLikeTransformation(segments[0])) segments.shift();
+                var path = segments.join('/');
+                if (!path) return url;
+                var t = ['f_' + (options.format || 'auto'), 'q_' + (options.quality || 'auto:eco')];
+                if (options.width) t.push('w_' + Math.round(options.width));
+                if (options.height) t.push('h_' + Math.round(options.height));
+                if (options.crop) t.push('c_' + options.crop);
+                else if (options.width || options.height) t.push('c_limit');
+                return match[1] + match[2] + '/upload/' + t.join(',') + '/' + path + parts.query + parts.hash;
+            }
+
+            function srcSet(url, widths, options) {
+                if (!isCloudinaryUrl(url) || !Array.isArray(widths) || widths.length === 0) return '';
+                return widths.map(function (w) {
+                    return optimizeUrl(url, Object.assign({}, options, { width: w })) + ' ' + w + 'w';
+                }).join(', ');
+            }
+
+            global.MTCloudinary = { isCloudinaryUrl: isCloudinaryUrl, optimizeUrl: optimizeUrl, srcSet: srcSet };
+            global.optimizeCloudinaryUrl = optimizeUrl;
+            global.buildCloudinarySrcSet = srcSet;
+        })(window);
+
+        const SOCIAL_ICONS = {
+            instagram: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+            tiktok: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>`,
+            facebook: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`,
+            whatsapp: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2z"/></svg>`
+        };
+
+        const HOURS_BY_LANG = {
+            en: "Sunday - Thursday: 11:00 AM - 8:00 PM<br>Friday & Saturday: 11:00 AM - 9:00 PM",
+            es: "Domingo a Jueves: 11:00 AM - 8:00 PM<br>Viernes y Sábado: 11:00 AM - 9:00 PM"
+        };
+
+        let currentLang = 'en';
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+            document.querySelectorAll('[data-en]').forEach(el => {
+                const val = el.getAttribute('data-' + lang);
+                if (val !== null) el.textContent = val;
+            });
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn && enBtn) {
+                esBtn.classList.toggle('active', lang === 'es');
+                enBtn.classList.toggle('active', lang === 'en');
+            }
+
+            const infoHours = document.getElementById('info-hours');
+            const footerHours = document.getElementById('footer-hours');
+            if (infoHours) infoHours.innerHTML = HOURS_BY_LANG[lang];
+            if (footerHours) footerHours.innerHTML = HOURS_BY_LANG[lang];
+
+            const footerPhone = document.getElementById('footer-phone');
+            const phoneNum = (window.MENU_TECH_STATE && window.MENU_TECH_STATE.info && window.MENU_TECH_STATE.info.phone) || '509-579-0404';
+            if (footerPhone) {
+                footerPhone.textContent = (lang === 'es' ? 'Teléfono: ' : 'Phone: ') + phoneNum;
+            }
+        }
+
+        function updateUI(data) {
+            if (!data) return;
+            if (data.lang) applyLanguage(data.lang);
+
+            if (data.title) {
+                const brandText = document.getElementById('nav-brand-text');
+                if (brandText) brandText.textContent = data.title;
+            }
+
+            if (data.logoImg) {
+                const optimizedLogo = optimizeCloudinaryUrl(data.logoImg, { width: 400 });
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                if (logo) logo.src = optimizedLogo;
+                if (favicon) favicon.href = optimizedLogo;
+            }
+
+            if (data.heroImg) {
+                const heroImg = document.getElementById('hero-bg-img');
+                if (heroImg) heroImg.src = optimizeCloudinaryUrl(data.heroImg, { width: 1600 });
+            }
+
+            if (data.heroAddress !== undefined) {
+                const addr = document.getElementById('hero-address');
+                if (addr) addr.textContent = data.heroAddress;
+            }
+
+            if (data.aboutImg1) {
+                const img1 = document.getElementById('about-img-1');
+                if (img1) img1.src = optimizeCloudinaryUrl(data.aboutImg1, { width: 700 });
+            }
+            if (data.aboutImg2) {
+                const img2 = document.getElementById('about-img-2');
+                if (img2) img2.src = optimizeCloudinaryUrl(data.aboutImg2, { width: 700 });
+            }
+
+            if (data.info) {
+                const phoneEl = document.getElementById('info-phone');
+                const addressEl = document.getElementById('info-address');
+                const fAddress = document.getElementById('footer-address');
+                if (phoneEl && data.info.phone) {
+                    phoneEl.textContent = data.info.phone;
+                    phoneEl.href = 'tel:' + data.info.phone.replace(/\D/g, '');
+                }
+                if (addressEl && data.info.address) addressEl.textContent = data.info.address;
+                if (fAddress && data.info.address) fAddress.textContent = data.info.address;
+            }
+
+            if (data.socials) {
+                const socialContainer = document.getElementById('social-icons');
+                if (socialContainer) {
+                    socialContainer.innerHTML = data.socials.map(s => {
+                        let platform = s.platform;
+                        if (s.url && s.url.toLowerCase().includes('tiktok.com')) platform = 'tiktok';
+                        const label = platform.charAt(0).toUpperCase() + platform.slice(1);
+                        return `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="${label}">${SOCIAL_ICONS[platform] || ''}</a>`;
+                    }).join('');
+                }
+            }
+
+            if (data.gallery) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map((img, i) => {
+                        const srcSet = window.buildCloudinarySrcSet(img, [300, 600], { height: 600, crop: 'fill' });
+                        return `<div class="gallery-item"><img src="${optimizeCloudinaryUrl(img, { width: 600, height: 600, crop: 'fill' })}" ${srcSet ? `srcset="${srcSet}" sizes="(max-width: 768px) 50vw, 25vw"` : ''} alt="Cozumel Mexican Cuisine dish ${i + 1}" class="gallery-img" loading="lazy" decoding="async" width="600" height="600"></div>`;
+                    }).join('');
+                }
+            }
+        }
+
+        window.addEventListener('message', (event) => {
+            if (event.data && event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            if (window.MENU_TECH_STATE) updateUI(window.MENU_TECH_STATE);
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+
+            const navbarToggler = document.getElementById('navbar-toggler');
+            const navMenu = document.getElementById('nav-menu');
+            if (navbarToggler && navMenu) {
+                navbarToggler.addEventListener('click', () => {
+                    const isOpen = navMenu.classList.toggle('active');
+                    navbarToggler.setAttribute('aria-expanded', String(isOpen));
+                });
+
+                document.addEventListener('click', (e) => {
+                    if (!navbarToggler.contains(e.target) && !navMenu.contains(e.target)) {
+                        navMenu.classList.remove('active');
+                        navbarToggler.setAttribute('aria-expanded', 'false');
+                    }
+                });
+
+                navMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navMenu.classList.remove('active');
+                        navbarToggler.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 60);
+            });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal-section').forEach(sec => observer.observe(sec));
+        });
+    </script>
+</body>
+</html>
